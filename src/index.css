@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="light"] {
+  --mb-bg: #f8fafc;
+  --mb-surface: #ffffff;
+  --mb-surface-alt: #f1f5f9;
+  --mb-border: #e2e8f0;
+  --mb-input-border: #cbd5e1;
+  --mb-text: #0f172a;
+  --mb-muted: #475569;
+  --mb-subtle: #64748b;
+  --mb-accent: #1d4ed8;
+  --mb-accent-hover: #1e40af;
+  --mb-accent-soft: #eff6ff;
+  --mb-green: #15803d;
+  --mb-amber: #b45309;
+  --mb-red: #b91c1c;
+}
+
+[data-theme="dark"] {
+  --mb-bg: #0b1120;
+  --mb-surface: #111827;
+  --mb-surface-alt: #1e293b;
+  --mb-border: #1e293b;
+  --mb-input-border: #334155;
+  --mb-text: #f1f5f9;
+  --mb-muted: #94a3b8;
+  --mb-subtle: #64748b;
+  --mb-accent: #3b82f6;
+  --mb-accent-hover: #2563eb;
+  --mb-accent-soft: rgba(59, 130, 246, 0.14);
+  --mb-green: #4ade80;
+  --mb-amber: #fbbf24;
+  --mb-red: #f87171;
+}
+
+html,
+body {
+  margin: 0;
+  background-color: var(--mb-bg);
+  color: var(--mb-text);
+  font-family: "Cairo", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+[lang="en"] body {
+  font-family: "Plus Jakarta Sans", "Cairo", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
